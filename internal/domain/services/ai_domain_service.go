@@ -4,7 +4,7 @@ package services
 import (
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-profile-unified/internal/domain/entities"
 )
 
 // AIDomainService provides domain logic for AI-related operations

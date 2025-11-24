@@ -7,7 +7,7 @@ import (
 	"math"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-profile-unified/pkg/logger"
 	"go.uber.org/zap"
 )
 

@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/state/store"
+	"github.com/vertikon/mcp-profile-unified/internal/state/store"
 )
 
 // StateFacade provides a simplified interface for state operations
